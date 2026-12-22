@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Radoli House",
+  "description": "Official heritage luxury hotel website for Hotel Radoli House in Jaipur, Rajasthan — featuring rooms, Flame Onn pure vegetarian restaurant, rooftop dining, common swimming pool, and WhatsApp booking enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
