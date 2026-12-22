@@ -39,8 +39,8 @@ export const HOTEL_INFO = {
   // Editable Contact Information — replace bracketed placeholders with confirmed details
   contact: {
     address: 'D-77, Ghiya Marg, Sindhi Colony, Bani Park, Jaipur, Rajasthan 302016',
-    phone: '[ADD / CONFIRM HOTEL PHONE NUMBER]',
-    email: '[ADD / CONFIRM HOTEL EMAIL]',
+    phone: '+91 9602204050',
+    email: 'radolihousejaipur@gmail.com',
     googleMapsUrl: 'https://maps.app.goo.gl/W7YtS4cUD15ncbZK6',
     /**
      * Official Google Maps place listing resolved from your provided link so
