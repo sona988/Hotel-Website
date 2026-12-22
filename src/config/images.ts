@@ -43,6 +43,14 @@ export const SITE_IMAGES = {
     slotKey: 'hotelExteriorNight',
     objectPosition: 'center 45%',
   },
+  hotelExteriorDay: {
+    src: '/assets/aistudio/DSC05425_c3133be6.JPG',
+    alt: 'Hotel Radoli House daytime exterior facade featuring traditional Rajasthani jharokhas, carved arches, and Flame Onn rooftop signage in Bani Park, Jaipur',
+    caption: 'Hotel Radoli House Exterior — Bani Park, Jaipur',
+    isPreview: false,
+    slotKey: 'hotelExteriorDay',
+    objectPosition: 'center 45%',
+  },
   hotelLobby: {
     src: '/src/assets/images/hotel_courtyard_lobby_1797829420060.jpg',
     alt: 'Heritage arched lobby lounge with carved wooden seating (illustrative preview)',

@@ -27,13 +27,13 @@ export function HomePage() {
       {/* B. Hero Section */}
       <section className="relative w-full min-h-[76vh] max-h-[820px] flex items-center bg-[#2a170e] overflow-hidden">
         <img
-          src={SITE_IMAGES.hotelExteriorNight.src}
-          alt={SITE_IMAGES.hotelExteriorNight.alt}
+          src={SITE_IMAGES.hotelExteriorDay.src}
+          alt={SITE_IMAGES.hotelExteriorDay.alt}
           referrerPolicy="no-referrer"
-          className="absolute inset-0 w-full h-full object-cover object-[center_48%]"
+          className="absolute inset-0 w-full h-full object-cover object-[center_45%]"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#140b06]/82 via-[#1a0e08]/38 to-[#140b06]/20"
+          className="absolute inset-0 bg-gradient-to-t from-[#140b06]/82 via-[#1a0e08]/48 to-[#140b06]/25"
           aria-hidden="true"
         />
         <div className="relative z-10 w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
